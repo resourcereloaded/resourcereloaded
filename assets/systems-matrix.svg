@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Core Systems Matrix — Web, Automation and AI, Product and Operations">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0B162C"/>
+      <stop offset="100%" stop-color="#070E1D"/>
+    </linearGradient>
+    <linearGradient id="topCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="topIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="topEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 01: Full-Stack Web -->
+  <g transform="translate(0, 8)">
+    <rect width="380" height="234" rx="14" fill="url(#cardBg)" stroke="#1E3A5F" stroke-width="1.2"/>
+    <rect x="1" y="1" width="378" height="3" rx="1.5" fill="url(#topCyan)"/>
+    <!-- Index + Icon -->
+    <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#00E5FF" letter-spacing="2">MODULE 01 // ENG</text>
+    <g transform="translate(332, 20)" fill="none" stroke="#00E5FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+      <polyline points="8 6 2 12 8 18"/>
+      <polyline points="16 6 22 12 16 18"/>
+      <line x1="14" y1="4" x2="10" y2="20"/>
+    </g>
+    <text x="24" y="68" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="700" fill="#F1F5F9">Full-Stack Web</text>
+    <text x="24" y="94" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94A3B8">Modern web interfaces, responsive UI systems,</text>
+    <text x="24" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94A3B8">and reliable API-driven applications.</text>
+    <line x1="24" y1="138" x2="356" y2="138" stroke="#1E3A5F" stroke-width="1"/>
+    <!-- Chips -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#7DD3FC">
+      <rect x="24" y="156" width="96" height="26" rx="6" fill="#0F2342" stroke="#00E5FF" stroke-opacity="0.35"/>
+      <text x="72" y="173" text-anchor="middle">JavaScript</text>
+      <rect x="128" y="156" width="96" height="26" rx="6" fill="#0F2342" stroke="#00E5FF" stroke-opacity="0.35"/>
+      <text x="176" y="173" text-anchor="middle">TypeScript</text>
+      <rect x="232" y="156" width="76" height="26" rx="6" fill="#0F2342" stroke="#00E5FF" stroke-opacity="0.35"/>
+      <text x="270" y="173" text-anchor="middle">HTML5</text>
+      <rect x="24" y="190" width="74" height="26" rx="6" fill="#0F2342" stroke="#00E5FF" stroke-opacity="0.35"/>
+      <text x="61" y="207" text-anchor="middle">React</text>
+      <rect x="106" y="190" width="84" height="26" rx="6" fill="#0F2342" stroke="#00E5FF" stroke-opacity="0.35"/>
+      <text x="148" y="207" text-anchor="middle">Node.js</text>
+      <rect x="198" y="190" width="92" height="26" rx="6" fill="#0F2342" stroke="#00E5FF" stroke-opacity="0.35"/>
+      <text x="244" y="207" text-anchor="middle">REST APIs</text>
+    </g>
+  </g>
+
+  <!-- Card 02: Automation & AI Agents -->
+  <g transform="translate(410, 8)">
+    <rect width="380" height="234" rx="14" fill="url(#cardBg)" stroke="#1E3A5F" stroke-width="1.2"/>
+    <rect x="1" y="1" width="378" height="3" rx="1.5" fill="url(#topIndigo)"/>
+    <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#A5B4FC" letter-spacing="2">MODULE 02 // AUTO</text>
+    <g transform="translate(332, 20)" fill="none" stroke="#818CF8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+      <circle cx="12" cy="12" r="4"/>
+      <path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12"/>
+    </g>
+    <text x="24" y="68" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="700" fill="#F1F5F9">Automation &amp; AI</text>
+    <text x="24" y="94" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94A3B8">Self-hosted gateways, intelligent workflows,</text>
+    <text x="24" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94A3B8">and agentic tools that remove manual toil.</text>
+    <line x1="24" y1="138" x2="356" y2="138" stroke="#1E3A5F" stroke-width="1"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#C7D2FE">
+      <rect x="24" y="156" width="96" height="26" rx="6" fill="#171E45" stroke="#818CF8" stroke-opacity="0.38"/>
+      <text x="72" y="173" text-anchor="middle">AI Agents</text>
+      <rect x="128" y="156" width="110" height="26" rx="6" fill="#171E45" stroke="#818CF8" stroke-opacity="0.38"/>
+      <text x="183" y="173" text-anchor="middle">Self-Hosted</text>
+      <rect x="246" y="156" width="76" height="26" rx="6" fill="#171E45" stroke="#818CF8" stroke-opacity="0.38"/>
+      <text x="284" y="173" text-anchor="middle">OpenWA</text>
+      <rect x="24" y="190" width="96" height="26" rx="6" fill="#171E45" stroke="#818CF8" stroke-opacity="0.38"/>
+      <text x="72" y="207" text-anchor="middle">Workflows</text>
+      <rect x="128" y="190" width="96" height="26" rx="6" fill="#171E45" stroke="#818CF8" stroke-opacity="0.38"/>
+      <text x="176" y="207" text-anchor="middle">Webhooks</text>
+      <rect x="232" y="190" width="66" height="26" rx="6" fill="#171E45" stroke="#818CF8" stroke-opacity="0.38"/>
+      <text x="265" y="207" text-anchor="middle">Bots</text>
+    </g>
+  </g>
+
+  <!-- Card 03: Real Estate & Product Ops -->
+  <g transform="translate(820, 8)">
+    <rect width="380" height="234" rx="14" fill="url(#cardBg)" stroke="#1E3A5F" stroke-width="1.2"/>
+    <rect x="1" y="1" width="378" height="3" rx="1.5" fill="url(#topEmerald)"/>
+    <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6EE7B7" letter-spacing="2">MODULE 03 // OPS</text>
+    <g transform="translate(332, 20)" fill="none" stroke="#34D399" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+      <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+      <polyline points="2 12 12 17 22 12"/>
+      <polyline points="2 17 12 22 22 17"/>
+    </g>
+    <text x="24" y="68" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="21" font-weight="700" fill="#F1F5F9">Product &amp; Ops</text>
+    <text x="24" y="94" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94A3B8">Real estate operations, digital showcases,</text>
+    <text x="24" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#94A3B8">and scalable business execution systems.</text>
+    <line x1="24" y1="138" x2="356" y2="138" stroke="#1E3A5F" stroke-width="1"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#A7F3D0">
+      <rect x="24" y="156" width="110" height="26" rx="6" fill="#0B2A2B" stroke="#34D399" stroke-opacity="0.35"/>
+      <text x="79" y="173" text-anchor="middle">Real Estate</text>
+      <rect x="142" y="156" width="110" height="26" rx="6" fill="#0B2A2B" stroke="#34D399" stroke-opacity="0.35"/>
+      <text x="197" y="173" text-anchor="middle">Plotted Dev</text>
+      <rect x="260" y="156" width="90" height="26" rx="6" fill="#0B2A2B" stroke="#34D399" stroke-opacity="0.35"/>
+      <text x="305" y="173" text-anchor="middle">Strategy</text>
+      <rect x="24" y="190" width="96" height="26" rx="6" fill="#0B2A2B" stroke="#34D399" stroke-opacity="0.35"/>
+      <text x="72" y="207" text-anchor="middle">Operations</text>
+      <rect x="128" y="190" width="102" height="26" rx="6" fill="#0B2A2B" stroke="#34D399" stroke-opacity="0.35"/>
+      <text x="179" y="207" text-anchor="middle">Lead Flow</text>
+      <rect x="238" y="190" width="84" height="26" rx="6" fill="#0B2A2B" stroke="#34D399" stroke-opacity="0.35"/>
+      <text x="280" y="207" text-anchor="middle">Product</text>
+    </g>
+  </g>
+</svg>

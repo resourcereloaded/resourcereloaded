@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 175" width="1200" height="175" role="img" aria-label="Featured Missions — Active Repositories">
+  <defs>
+    <linearGradient id="mBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B162C"/>
+      <stop offset="100%" stop-color="#060E1F"/>
+    </linearGradient>
+    <linearGradient id="mLineCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mLineIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mLineEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Mission 01: Aloka-Green-County -->
+  <g transform="translate(0, 6)">
+    <rect width="380" height="162" rx="14" fill="url(#mBg)" stroke="#1E3A5F" stroke-width="1.2"/>
+    <rect x="20" y="18" width="60" height="2" fill="url(#mLineEmerald)"/>
+    <text x="20" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#6EE7B7" letter-spacing="1.8">MISSION 01 // WEB</text>
+    <text x="20" y="70" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9">Aloka-Green-County</text>
+    <text x="20" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#94A3B8">Digital experience and web platform</text>
+    <text x="20" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#94A3B8">for plotted real estate development.</text>
+    <circle cx="26" cy="140" r="4" fill="#FACC15"/>
+    <text x="38" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#CBD5E1">JavaScript</text>
+    <text x="360" y="144" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#38BDF8">VIEW REPO →</text>
+  </g>
+
+  <!-- Mission 02: OpenWA -->
+  <g transform="translate(410, 6)">
+    <rect width="380" height="162" rx="14" fill="url(#mBg)" stroke="#1E3A5F" stroke-width="1.2"/>
+    <rect x="20" y="18" width="60" height="2" fill="url(#mLineIndigo)"/>
+    <text x="20" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#A5B4FC" letter-spacing="1.8">MISSION 02 // AUTO</text>
+    <text x="20" y="70" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9">OpenWA</text>
+    <text x="20" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#94A3B8">Free, open-source, self-hosted</text>
+    <text x="20" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#94A3B8">WhatsApp API Gateway exploration.</text>
+    <circle cx="26" cy="140" r="4" fill="#818CF8"/>
+    <text x="38" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#CBD5E1">Automation</text>
+    <text x="360" y="144" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#38BDF8">VIEW REPO →</text>
+  </g>
+
+  <!-- Mission 03: portfolio -->
+  <g transform="translate(820, 6)">
+    <rect width="380" height="162" rx="14" fill="url(#mBg)" stroke="#1E3A5F" stroke-width="1.2"/>
+    <rect x="20" y="18" width="60" height="2" fill="url(#mLineCyan)"/>
+    <text x="20" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#00E5FF" letter-spacing="1.8">MISSION 03 // CORE</text>
+    <text x="20" y="70" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="19" font-weight="700" fill="#F1F5F9">portfolio</text>
+    <text x="20" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#94A3B8">Personal portfolio showcasing</text>
+    <text x="20" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#94A3B8">expertise, projects, and career log.</text>
+    <circle cx="26" cy="140" r="4" fill="#F97316"/>
+    <text x="38" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#CBD5E1">HTML</text>
+    <text x="360" y="144" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#38BDF8">VIEW REPO →</text>
+  </g>
+</svg>

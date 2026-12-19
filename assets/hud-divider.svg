@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="presentation">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050914" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#00E5FF" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.9"/>
+      <stop offset="78%" stop-color="#00E5FF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#050914" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <line x1="20" y1="14" x2="1180" y2="14" stroke="url(#divLine)" stroke-width="1.5"/>
+  <g stroke="#38BDF8" stroke-width="1" opacity="0.5">
+    <line x1="240" y1="10" x2="240" y2="18"/>
+    <line x1="480" y1="11" x2="480" y2="17"/>
+    <line x1="720" y1="11" x2="720" y2="17"/>
+    <line x1="960" y1="10" x2="960" y2="18"/>
+  </g>
+  <g transform="translate(600,14)" filter="url(#glow)">
+    <polygon points="0,-6 6,0 0,6 -6,0" fill="#060B16" stroke="#00E5FF" stroke-width="1.5"/>
+    <circle r="2" fill="#00E5FF">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
